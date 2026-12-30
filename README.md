@@ -21,7 +21,7 @@
 
 I'm a data analyst with a BS in Software Engineering from Sarhad University of Science & IT. I clean data, check every number, and build dashboards and reports that show a team what to do next.
 
-- 🔍 Data Analyst Intern at **ZYROO** (Aug – Oct 2026)
+- 🔍 Data Analyst Intern at **ZYRO** (Aug – Oct 2026)
 - 🐍 Python Programmer Intern at **Synergistic Tech Solution** (2024 – 2025)
 - 🚦 Final year project: **Traffic Sign Recognition System** with deep neural networks
 - 🎯 Practising SQL and algorithm puzzles on LeetCode
